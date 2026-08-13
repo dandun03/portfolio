@@ -9,7 +9,7 @@ I'm a Berlin-based communication designer specializing in brand identity, web de
 https://dandunstudio.myportfolio.com/work
 
 ## Selected Work
-- Landesprogramm für Alleinerziehende — Brand Identity, Illustration, WordPress (Berlin Senate)
+- Landesprogramm für Alleinerziehende — Brand Identity, Illustration, WordPress 
 - BBWA Friedrichshain-Kreuzberg — Logo & Brand Manual
 - Plapperegg — Brand Identity
 
